@@ -41,6 +41,7 @@ I am currently pursuing a Master of Science in Supply Chain Analytics at Califor
 ## Projects
 
 * [E-Portfolio Guide](/building-my-eportfolio/)
+* [Inventory and Safety Stock Analysis](/inventory_safety_stock/)
 
 ## Education
 
