@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Inventory and Safety-Stock Analysis"
-permalink: /inventory-safety-stock/
+permalink: /inventory_safety_stock/
 author_profile: true
 toc: true
 toc_label: "Project Contents"
