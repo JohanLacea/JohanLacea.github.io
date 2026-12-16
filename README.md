@@ -22,7 +22,12 @@ This project showcases graduate coursework using Python to prepare inventory dat
 
 The project page includes an overview, a sample results screenshot, and a link to the separate coursework repository containing the supporting data and combined analysis notebook.
 
+## Transportation Cost Analysis
+
+This project uses storytelling, Python, and Power BI to explore transportation costs and invoice delays. It combines data preparation and visual analysis with an interactive report showing cost trends and forecasts.
+
+The project page includes a three-minute story, storyboard, Python charts, and Power BI screenshots, along with a link to the seperate coursework repository containing the supporting data, analysis notebook, and report file.
+
 ## Connect
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/johanlacea/)
-
