@@ -20,6 +20,12 @@ I bring more than a decade of logistics and operations leadership experience in 
 
 I am currently pursuing a Master of Science in Supply Chain Analytics at California State University San Marcos, building on my Bachelor of Science in Global Supply Chain Management.
 
+## Projects
+
+* [E-Portfolio Guide](/building-my-eportfolio/)
+* [Inventory and Safety Stock Analysis](/inventory_safety_stock/)
+* [Transportation Cost Analysis](/transportation_cost_analysis/)
+
 ## Professional Experience
 
 ### Supply Chain Procurement Intern — Metrea Aviation
@@ -37,11 +43,6 @@ I am currently pursuing a Master of Science in Supply Chain Analytics at Califor
 * Coordinated personnel, equipment, maintenance, transportation, and deployment requirements.
 * Used GCSS-MC, an Oracle-based enterprise resource planning system, to support supply, maintenance, and inventory activities.
 * Managed logistics activities supporting mission readiness and global operations.
-
-## Projects
-
-* [E-Portfolio Guide](/building-my-eportfolio/)
-* [Inventory and Safety Stock Analysis](/inventory_safety_stock/)
 
 ## Education
 
