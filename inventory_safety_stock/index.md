@@ -51,9 +51,9 @@ These two measures provide the inputs for the safety-stock formula.
 
 ## Step 5: Calculate Safety Stock
 
-Convert the 75%, 90%, and 95% service levels into normal-distribution z-scores. Apply the assignment's formula to each SKU:
+Convert the 75%, 90%, and 95% service levels into normal-distribution z-scores. Apply the formula to each SKU:
 
-```text
+```
 Safety stock = z-score x quantity standard deviation x square root of average lead time
 ```
 
@@ -73,8 +73,8 @@ Compare the largest, smallest, and average safety-stock estimates at the 95% ser
 
 | Measure | Result |
 |---|---|
-| Largest estimate | 350.37 units — SKU 97C80CE7 |
-| Smallest estimate | 31.60 units — SKU 3453F69E |
+| Largest estimate | 350.37 units -- SKU 97C80CE7 |
+| Smallest estimate | 31.60 units -- SKU 3453F69E |
 | Average across 400 SKUs | 105.39 units |
 
 The estimates differ because quantity variation and average lead time differ across items. The results provide a starting point for comparing inventory needs and evaluating the effect of different service levels.
