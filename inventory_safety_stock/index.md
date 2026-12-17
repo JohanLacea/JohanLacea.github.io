@@ -98,7 +98,7 @@ The notebook also uses observed quantity percentiles to calculate alternative in
 
 [View the analysis notebook](https://github.com/JohanLacea/inventory_and_safety_stock_analysis/blob/main/safety_stock_analysis/notebooks/inventory_and_safety_stock_analysis.ipynb)
 
-[Browse the supporting data](https://github.com/JohanLacea/inventory_and_safety_stock_analysis/tree/main/safety_stock_analysis/data/)
+[Browse the supporting data](https://github.com/JohanLacea/inventory_and_safety_stock_analysis/tree/main/safety_stock_analysis/data)
 
 ## Professional Portfolio
 
