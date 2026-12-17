@@ -102,14 +102,6 @@ The notebook also uses observed quantity percentiles to calculate alternative in
 
 [Browse the supporting data](safety_stock_analysis/data/)
 
-## Running the Analysis
-
-Open the notebook in VS Code with Python and Jupyter support. The notebook uses pandas and SciPy.
-
-Keep the existing folder structure so the notebook can locate its data through the relative file paths. Restart the kernel and run all cells from top to bottom to reproduce the results.
-
-Supporting references are included in the notebook.
-
 ## Professional Portfolio
 
 [View the project page](https://johanlacea.github.io/inventory_safety_stock/)
