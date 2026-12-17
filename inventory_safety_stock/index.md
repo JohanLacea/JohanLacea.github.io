@@ -31,7 +31,7 @@ The table below shows a sable of the safety-stock calculations form the combined
 
 ## Explore the Project
 
-[View the project repository](https://github.com/JohanLacea/OM620-Assignments)
+[View the project repository](https://github.com/JohanLacea/inventory_and_safety_stock_analysis)
 
 The repository contians the supporting datasets, cobmined notebook, and brief summary of the project.
 
