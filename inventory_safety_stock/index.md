@@ -83,8 +83,6 @@ The estimates differ because quantity variation and average lead time differ acr
 
 The results reflect the documented cleaning decisions, including treating negative quantities as sign-entry errors. That assumption would need confirmation before using the estimates operationally.
 
-The calculation uses variation in individual transaction quantities and lead times measured in days. Operational use would also require confirming that the demand time basis matches the lead-time units.
-
 ## Optional Extension
 
 The notebook also uses observed quantity percentiles to calculate alternative inventory buffers. This provides another way to examine the quantity distribution alongside the normal-distribution method.
