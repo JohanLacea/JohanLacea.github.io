@@ -98,7 +98,7 @@ Read the forecast as an estimate rather than a guaranteed outcome. Changes in sh
 
 The filtered example demonstrates how users can move from the overall report to a narrower question. Selecting a year or shipping method updates the visuals connected to that filter, making it easier to examine the relevant records.
 
-Users can then clear the selection to return to the broader view. The screenshot below shows one example; the interactive controls are available when the report is opened in Power BI.
+Users can then clear the selection to return to the broader view. The screenshot above shows one example; the interactive controls are available when the report is opened in Power BI.
 
 ## Step 5: Interpret the Results and Next Steps
 
@@ -111,11 +111,11 @@ The repository contains the source data, Python notebooks, exported charts, and 
 
 The transportation datasets for Assignments 2 and 3 share the name `tr_data_22_24.csv`, but contain different data. They are stored in separate folders to keep each analysis connected to its correct source files.
 
-[Browse the Python notebook](notebook/)
+[Browse the Python notebook](https://github.com/JohanLacea/transportation_cost_analysis/blob/main/notebook/transportation_cost_analysis.ipynb)
 
-[Browse the Power BI report files](pbi/)
+[Browse the Power BI report files](https://github.com/JohanLacea/transportation_cost_analysis/blob/main/pbi/transportation_cost_dashboard.pbix)
 
-[Browse the supporting datasets](data/)
+[Browse the supporting datasets](https://github.com/JohanLacea/transportation_cost_analysis/tree/main/data)
 
 ## Explore My Portfolio
 
